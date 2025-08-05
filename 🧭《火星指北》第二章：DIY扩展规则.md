@@ -36,3 +36,5 @@
 
 - **Underworld** 
   引入黑市、阴谋等主题机制，有趣但尚未完全平衡。
+[Terraforming Mars - Underworld rulebook v2.5 zh-Hans.pdf](https://github.com/user-attachments/files/21605132/Terraforming.Mars.-.Underworld.rulebook.v2.5.zh-Hans.pdf)
+
