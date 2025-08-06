@@ -12,6 +12,9 @@
 - **Double Corp**  
   起始阶段可选择两家公司，提升起手策略空间。
 
+- **快速模式**  
+  玩家的每个回合必须进行2次行动，若提前结束回合，则跳过该时代。
+
 ---
 
 ### 🌐 社区扩展总览
@@ -37,4 +40,10 @@
 - **Underworld** 
   引入地下资源、腐败等主题机制，大型扩展。
 [Terraforming Mars - Underworld rulebook v2.5 zh-Hans.pdf](https://github.com/user-attachments/files/21605132/Terraforming.Mars.-.Underworld.rulebook.v2.5.zh-Hans.pdf)
+
+- **Chemical** 
+https://boardgamegeek.com/thread/3137924/a-new-home-for-all-of-my-projects
+
+ 
+[ⓘ](https://github.com/wjcxymy/my-terraforming-mars/wiki)
 
