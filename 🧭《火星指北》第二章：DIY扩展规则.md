@@ -42,8 +42,6 @@
 [Terraforming Mars - Underworld rulebook v2.5 zh-Hans.pdf](https://github.com/user-attachments/files/21605132/Terraforming.Mars.-.Underworld.rulebook.v2.5.zh-Hans.pdf)
 
 - **Chemical** 
+  超大型扩展（具有官方风味），原作者已新增570张卡牌，私服目前仅搬运了一部分。
 https://boardgamegeek.com/thread/3137924/a-new-home-for-all-of-my-projects
-
- 
-[ⓘ](https://github.com/wjcxymy/my-terraforming-mars/wiki)
 
